@@ -4,7 +4,11 @@ Welcome to the official documentation for the iPIXEL Color Home Assistant integr
 
 ## What is iPIXEL Color?
 
-iPIXEL Color is a custom Home Assistant integration that allows you to control iPIXEL Color LED matrix displays via Bluetooth. These compact LED displays are popular for showing custom text, time, and graphics, and have recently become widely available as the **B.K. Light LED Pixel Board** sold at Action stores.
+**iPixel Color** is a mobile app used to control various LED matrix displays via Bluetooth. These compact LED displays are popular for showing custom text, time, and graphics, and have recently become widely available as the **B.K. Light LED Pixel Board** sold at Action stores.
+
+This **Home Assistant integration** allows you to control LED matrix displays designed for the iPixel Color app directly from Home Assistant.
+
+> **Disclaimer:** This integration is an independent, community-developed project. It is not affiliated with, endorsed by, or related in any way to the manufacturers of the iPixel Color app or their brand.
 
 ## Key Features
 
